@@ -3,3 +3,4 @@ This wiki exists to instruct developers who wish to implement NuLog in their app
 
 1. The Basics  
   1.1 [Hello World](https://github.com/ivanpointer/NuLog/wiki/1.1-Hello-World) - Most basic implementation.
+  1.2 [Tag Basics(https://github.com/ivanpointer/NuLog/wiki/1.2-Tag-Basics)
