@@ -10,8 +10,6 @@ I have prepared a presentation to thoroughly introduce NuLog.  If you prefer to 
 [NuLog Introduction Presentation PowerPoint](https://github.com/ivanpointer/NuLog/blob/master/Docs/NuLog%20Intro.pptx?raw=true)
 
 ## Developer Implementation (Quick-Start) Guide
-This wiki exists to instruct developers who wish to implement NuLog in their application in doing so.  I'm not much for filler, so let's dig in:
+This guide exists to instruct developers who wish to implement NuLog in their application in doing so.  A link to the developer implementation (quick-start) guide is below:
 
-1. The Basics  
-  1.1 [Hello World](https://github.com/ivanpointer/NuLog/wiki/1.1-Hello-World)  
-  1.2 [Tag Based Logging](https://github.com/ivanpointer/NuLog/wiki/1.2-Tag-Based-Logging)
+[Developer Implementation (Quick-Start) Guide](https://github.com/ivanpointer/NuLog/wiki/Developer-Implementation-(Quick-Start)-Guide)
