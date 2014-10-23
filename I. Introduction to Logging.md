@@ -13,5 +13,6 @@
 * A log target can display a log event immediately, such as in a terminal window, or store the log event to persistent storage, such as in a file or database
 * Log targets can also interface web services or email clients, delivering the log event to an external destination
 * A single log target is generally responsible for a single destination.  For example, a single "Text File Target" would write to a single file
+* A single application will likely have multiple targets
 
 **Up Next:** [II. Introduction to Tag-Based Logging](https://github.com/ivanpointer/NuLog/wiki/II.-Introduction-to-Tag-Based-Logging)
