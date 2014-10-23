@@ -2,4 +2,4 @@
 - [Introduction to Logging](https://github.com/ivanpointer/NuLog/wiki/I.-Introduction-to-Logging)  
 - [Introduction to Tag-Based Logging](https://github.com/ivanpointer/NuLog/wiki/II.-Introduction-to-Tag-Based-Logging)  
 - [Introduction to NuLog](https://github.com/ivanpointer/NuLog/blob/master/Docs/NuLog%20Intro.pdf?raw=true)  
-- [Developer Implementation (Quick-Start) Guide](https://github.com/ivanpointer/NuLog/wiki/Developer-Implementation-(Quick-Start)-Guide)
+- [Developer Implementation Guide (Quick-Start)](https://github.com/ivanpointer/NuLog/wiki/Developer-Implementation-Guide-(Quick-Start))
