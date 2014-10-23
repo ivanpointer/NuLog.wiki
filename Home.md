@@ -1,7 +1,8 @@
 ## Introduction to Logging
 This section is for persons who are new to the concept of logging in software development (Students and Junior Developers etc.)  If this is not you, and you are already familiar with the concepts of logging in software, move onto the next sections.  A link to the introduction is provided here:
 
-[Introduction to Logging](https://github.com/ivanpointer/NuLog/wiki/Introduction-to-Logging)
+[I. Introduction to Logging](https://github.com/ivanpointer/NuLog/wiki/I.-Introduction-to-Logging)  
+[II. Introduction to Tag-Based Logging](https://github.com/ivanpointer/NuLog/wiki/II.-Introduction-to-Tag-Based-Logging)
 
 ## Introduction to NuLog
 I have prepared a presentation to thoroughly introduce NuLog.  If you prefer to dig right in, look at the next section "Developer Implementation Guide".  Links to the NuLog Introduction Presentation is provided below:
