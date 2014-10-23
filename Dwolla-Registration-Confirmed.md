@@ -1,0 +1,2 @@
+## Confirmed!
+Dwolla has confirmed that you have registered for NuLog in Dwolla!  NuLog doesn't cost anything (to you), but if you would like to thank me in terms of donation, it is greatly appreciated!
