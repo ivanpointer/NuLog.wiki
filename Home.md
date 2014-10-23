@@ -13,4 +13,4 @@ I have prepared a presentation to thoroughly introduce NuLog.  If you prefer to 
 ## Developer Implementation (Quick-Start) Guide
 This guide exists to instruct developers who wish to implement NuLog in their application in doing so.  A link to the developer implementation (quick-start) guide is below:
 
-[Developer Implementation (Quick-Start) Guide](https://github.com/ivanpointer/NuLog/wiki/Developer-Implementation-(Quick-Start)-Guide)
+[Developer Implementation Guide (Quick-Start)](https://github.com/ivanpointer/NuLog/wiki/Developer-Implementation-Guide-(Quick-Start))
