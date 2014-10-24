@@ -7,8 +7,8 @@ This guide exists to instruct developers who wish to implement NuLog in their ap
   1.1 [Hello World](https://github.com/ivanpointer/NuLog/wiki/1.1-Hello-World)  
   1.2 [Tags](https://github.com/ivanpointer/NuLog/wiki/1.2-Tags)  
   1.3 [Rules]  
-  1.4 [Synchronous Logging]  
-  1.5 [Meta Data]  
+  1.4 [Meta Data]  
+  1.5 [Synchronous Logging]  
 2. **The Standard Layout**  
   2.1 [What are Layouts?]  
   2.2 [The Anatomy of a Layout Parameter]  
@@ -22,16 +22,37 @@ This guide exists to instruct developers who wish to implement NuLog in their ap
   3.5 [Email]  
 4. **Tag Groups**  
   4.1 [Tag Groups]  
+5. **Creating Advanced Rules**  
+  5.1 [The Final Flag]  
+6. **Appendix A: Legacy Logging Extension**  
+  6.1 [Using the Legacy Logging Extension]
+
+## Customizing NuLog
+It is very common for organizations to have unique and specific needs for logging.  NuLog was built from the ground-up with this in mind.  Step-by-step, I walk you through the different ways to extend, wrap and enhance NuLog without having to modify the source:
+
+1. **Building a Simple Target**  
+  1.1 [Basic Anatomy of a Target]  
+  1.2 [Characteristics of a Good Target]  
+  1.3 [A Simple Target] - Custom Target JSON  
+  1.4 [Making a Layout Target]  
+2. **Building an "Advanced" Target: Adding a Splash of Color**  
+  2.1 [Adding Color]  
+  2.2 [Adding Configuration]  
+  2.3 [Adding Meta Data]  
+  2.4 [Shutting Down the Target]
+3. **Taking Advantage of Asynchronous Logging in the Target**  
+  3.1 [Handling Multiple Log Events at Once]  
+4. **Extending the Logger**  
+  4.1 [Extending the Logger]  
 5. **Meta Data Providers**  
-  5.1 [Runtime Meta Data Providers]  
-  5.2 [Static Meta Data Providers]  
-6. **Creating Advanced Rules**  
-  6.1 [The Final Flag]  
-7. **Appendix A: Legacy Logging Extension**  
-  7.1 [Using the Legacy Logging Extension]
-
-## Creating Custom Targets
-It is very common for organizations to need to create a custom target.  NuLog was built from the ground-up with this in mind.  Step-by-step, I walk you through building and implementing a custom target for NuLog:
-
-8. Build the Target  
-  8.1 
+  5.1 [Purpose of Meta Data Providers]  
+  5.2 [Runtime Meta Data Providers]  
+  5.3 [Static Meta Data Providers]  
+6. **Configuration Extenders**  
+  6.1 [Implementing a Configuration Extender]  
+7. **Creating a Custom Layout**  
+  7.1 [Creating a Custom Layout]  
+8. **Creating a Custom Configuration Builder**  
+  8.2 [Creating a Custom Configuration Builder]  
+9. **Wrapping NuLog**  
+  9.1 [Wrapping NuLog]  
