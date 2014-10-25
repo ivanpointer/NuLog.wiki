@@ -21,8 +21,6 @@ This guide exists to instruct developers who wish to implement NuLog in their ap
   3.5 [Email]  
 4. **Tag Groups**  
   4.1 [Tag Groups]  
-5. **Creating Advanced Rules**  
-  5.1 [The Final Flag]  
 6. **Appendix A: Legacy Logging Extension**  
   6.1 [Using the Legacy Logging Extension]
 
