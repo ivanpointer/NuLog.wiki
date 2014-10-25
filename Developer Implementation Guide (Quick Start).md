@@ -42,8 +42,9 @@ It is very common for organizations to have unique and specific needs for loggin
   2.4 [Shutting Down the Target]
 3. **Taking Advantage of Asynchronous Logging in the Target**  
   3.1 [Handling Multiple Log Events at Once]  
-4. **Extending the Logger**  
-  4.1 [Extending the Logger]  
+4. **Custom Loggers**  
+  4.1 [Extending the Default Logger]  
+  4.2 [Implementing a Custom Logger]  
 5. **Meta Data Providers**  
   5.1 [Purpose of Meta Data Providers]  
   5.2 [Runtime Meta Data Providers]  
