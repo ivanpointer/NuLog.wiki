@@ -8,7 +8,7 @@ This guide exists to instruct developers who wish to implement NuLog in their ap
   1.2 [Tags and Rules](https://github.com/ivanpointer/NuLog/wiki/1.2-Tags-and-Rules)   
   1.3 [Meta Data]  (https://github.com/ivanpointer/NuLog/wiki/1.3-Meta-Data)  
   1.4 [Synchronous Logging]  
-2. **The Standard Layout**  
+2. **Formatting Log Events: The Standard Layout**  
   2.1 [What are Layouts?]  
   2.2 [The Anatomy of a Layout Parameter]  
   2.3 [Conditional Parameters]  
