@@ -6,10 +6,11 @@ This guide exists to instruct developers who wish to implement NuLog in their ap
 1. **The Basics**  
   1.1 [Hello World](https://github.com/ivanpointer/NuLog/wiki/1.1-Hello-World)  
   1.2 [Tags and Rules](https://github.com/ivanpointer/NuLog/wiki/1.2-Tags-and-Rules)   
-  1.3 [Meta Data](https://github.com/ivanpointer/NuLog/wiki/1.3-Meta-Data)  
-  1.4 [Synchronous Logging](https://github.com/ivanpointer/NuLog/wiki/1.4-Synchronous-Logging)  
-  1.5 [JSON Configuration Overview](https://github.com/ivanpointer/NuLog/wiki/1.5-JSON-Configuration-Overview)  
-  1.6 [Runtime Configuration Overview](https://github.com/ivanpointer/NuLog/wiki/1.6-Runtime-Configuration-Overview)  
+  1.3 [Tag Groups](https://github.com/ivanpointer/NuLog/wiki/1.3-Tag-Groups)  
+  1.4 [Meta Data](https://github.com/ivanpointer/NuLog/wiki/1.4-Meta-Data)  
+  1.5 [Synchronous Logging](https://github.com/ivanpointer/NuLog/wiki/1.5-Synchronous-Logging)  
+  1.6 [JSON Configuration Overview](https://github.com/ivanpointer/NuLog/wiki/1.6-JSON-Configuration-Overview)  
+  1.7 [Runtime Configuration Overview](https://github.com/ivanpointer/NuLog/wiki/1.7-Runtime-Configuration-Overview)  
 2. **Formatting Log Events: The Standard Layout**  
   2.1 [What are Layouts?]  
   2.2 [The Anatomy of a Layout Parameter]  
@@ -21,10 +22,8 @@ This guide exists to instruct developers who wish to implement NuLog in their ap
   3.3 [Console]  
   3.4 [Text File]  
   3.5 [Email]  
-4. **Tag Groups**  
-  4.1 [Tag Groups]  
-6. **Appendix A: Legacy Logging Extension**  
-  6.1 [Using the Legacy Logging Extension]
+4. **Appendix A: Legacy Logging Extension**  
+  4.1 [Using the Legacy Logging Extension]
 
 ## Customizing NuLog
 It is very common for organizations to have unique and specific needs for logging.  NuLog was built from the ground-up with this in mind.  Step-by-step, I walk you through the different ways to extend, wrap and enhance NuLog without having to modify the source:
