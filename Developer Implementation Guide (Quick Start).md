@@ -17,11 +17,11 @@ This guide exists to instruct developers who wish to implement NuLog in their ap
   2.3 [Conditional Parameters]  
   2.4 [Formatted Parameters]  
 3. **Standard Targets**  
-  3.1 [Trace]  
-  3.2 [Simple Console]  
-  3.3 [Console]  
-  3.4 [Text File]  
-  3.5 [Email]  
+  3.1 [Trace Target](https://github.com/ivanpointer/NuLog/wiki/3.1-Trace-Target)  
+  3.2 [Simple Console Target](https://github.com/ivanpointer/NuLog/wiki/3.2-Simple-Console-Target)  
+  3.3 [Console Target](https://github.com/ivanpointer/NuLog/wiki/3.3-Console-Target)  
+  3.4 [Text File Target](https://github.com/ivanpointer/NuLog/wiki/3.4-Text-File-Target)  
+  3.5 [Email Target](https://github.com/ivanpointer/NuLog/wiki/3.5-Email-Target)  
 4. **Appendix A: Legacy Logging Extension**  
   4.1 [Using the Legacy Logging Extension]
 
