@@ -15,7 +15,7 @@ This guide exists to instruct developers who wish to implement NuLog in their ap
   2.1 [Introduction to Layouts](https://github.com/ivanpointer/NuLog/wiki/2.1-Introduction-to-Layouts)  
   2.2 [Anatomy of a Layout Parameter](https://github.com/ivanpointer/NuLog/wiki/2.2-Anatomy-of-a-Layout-Parameter)  
   2.3 [Conditional Parameters](https://github.com/ivanpointer/NuLog/wiki/2.3-Conditional-Parameters)  
-  2.4 [Formatted Parameters]  
+  2.4 [Formatted Parameters](https://github.com/ivanpointer/NuLog/wiki/2.4-Formatted-Parameters)  
 3. **Standard Targets**  
   3.1 [Trace Target](https://github.com/ivanpointer/NuLog/wiki/3.1-Trace-Target)  
   3.2 [Simple Console Target](https://github.com/ivanpointer/NuLog/wiki/3.2-Simple-Console-Target)  
