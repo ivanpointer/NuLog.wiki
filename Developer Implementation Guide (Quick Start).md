@@ -9,8 +9,9 @@ This guide exists to instruct developers who wish to implement NuLog in their ap
   1.3 [Tag Groups](https://github.com/ivanpointer/NuLog/wiki/1.3-Tag-Groups)  
   1.4 [Meta Data](https://github.com/ivanpointer/NuLog/wiki/1.4-Meta-Data)  
   1.5 [Synchronous Logging](https://github.com/ivanpointer/NuLog/wiki/1.5-Synchronous-Logging)  
-  1.6 [JSON Configuration Overview](https://github.com/ivanpointer/NuLog/wiki/1.6-JSON-Configuration-Overview)  
-  1.7 [Runtime Configuration Overview](https://github.com/ivanpointer/NuLog/wiki/1.7-Runtime-Configuration-Overview)  
+  1.6 [The Logger Factory](https://github.com/ivanpointer/NuLog/wiki/1.6-The-Logger-Factory)  
+  1.7 [JSON Configuration Overview](https://github.com/ivanpointer/NuLog/wiki/1.7-JSON-Configuration-Overview)  
+  1.8 [Runtime Configuration Overview](https://github.com/ivanpointer/NuLog/wiki/1.8-Runtime-Configuration-Overview)  
 2. **Formatting Log Events: The Standard Layout**  
   2.1 [Introduction to Layouts](https://github.com/ivanpointer/NuLog/wiki/2.1-Introduction-to-Layouts)  
   2.2 [Anatomy of a Layout Parameter](https://github.com/ivanpointer/NuLog/wiki/2.2-Anatomy-of-a-Layout-Parameter)  
