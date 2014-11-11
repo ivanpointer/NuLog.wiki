@@ -30,7 +30,7 @@ This guide exists to instruct developers who wish to implement NuLog in their ap
 It is very common for organizations to have unique and specific needs for logging.  NuLog was built from the ground-up with this in mind.  Step-by-step, I walk you through the different ways to extend, wrap and enhance NuLog without having to modify the source:
 
 1. **Building a Simple Target**  
-  1.1 [Basic Anatomy of a Target]  
+  1.1 [Basic Anatomy of a Target](https://github.com/ivanpointer/NuLog/wiki/1.1-Basic-Anatomy-of-a-Target)  
   1.2 [Characteristics of a Good Target]  
   1.3 [A Simple Target] - Custom Target JSON  
   1.4 [Making a Layout Target]  
