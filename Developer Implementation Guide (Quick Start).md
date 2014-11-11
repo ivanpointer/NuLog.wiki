@@ -42,7 +42,7 @@ It is very common for organizations to have unique and specific needs for loggin
 3. **Taking Advantage of Asynchronous Logging in the Target**  
   3.1 [Handling Multiple Log Events at Once]  
 4. **Custom Loggers**  
-  4.1 [Extending the Default Logger]  
+  4.1 [Extending the Default Logger](https://github.com/ivanpointer/NuLog/wiki/4.1-Extending-the-Default-Logger)  
   4.2 [Implementing a Custom Logger]  
 5. **Meta Data Providers**  
   5.1 [Purpose of Meta Data Providers]  
