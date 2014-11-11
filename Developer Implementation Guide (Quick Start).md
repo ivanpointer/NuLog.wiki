@@ -34,7 +34,7 @@ It is very common for organizations to have unique and specific needs for loggin
   1.2 [A Simple Target](https://github.com/ivanpointer/NuLog/wiki/1.2-A-Simple-Target)  
   1.3 [Making a Layout Target](https://github.com/ivanpointer/NuLog/wiki/1.3-Making-a-Layout-Target)  
 2. **Building an "Advanced" Target: Adding a Splash of Color**  
-  2.1 [Adding Color]  
+  2.1 [Adding Color](https://github.com/ivanpointer/NuLog/wiki/2.1-Adding-Color)  
   2.2 [Adding Configuration]  
   2.3 [Adding Meta Data]  
   2.4 [Shutting Down the Target]
