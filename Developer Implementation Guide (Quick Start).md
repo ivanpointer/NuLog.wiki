@@ -49,7 +49,7 @@ It is very common for organizations to have unique and specific needs for loggin
   5.2 [Runtime Meta Data Providers]  
   5.3 [Static Meta Data Providers]  
 6. **Configuration Extenders**  
-  6.1 [Implementing a Configuration Extender]  
+  6.1 [Implementing a Configuration Extender](https://github.com/ivanpointer/NuLog/wiki/6.1-Implementing-a-Configuration-Extender)  
 7. **Creating a Custom Layout**  
   7.1 [Creating a Custom Layout]  
 8. **Creating a Custom Configuration Builder**  
