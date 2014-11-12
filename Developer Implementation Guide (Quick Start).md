@@ -37,7 +37,7 @@ It is very common for organizations to have unique and specific needs for loggin
   2.1 [Adding Color](https://github.com/ivanpointer/NuLog/wiki/2.1-Adding-Color)  
   2.2 [Adding Configuration](https://github.com/ivanpointer/NuLog/wiki/2.2-Adding-Configuration)  
   2.3 [Adding Meta Data](https://github.com/ivanpointer/NuLog/wiki/2.3-Adding-Meta-Data)  
-  2.4 [Shutting Down the Target]
+  2.4 [Shutting Down the Target](https://github.com/ivanpointer/NuLog/wiki/2.4-Shutting-Down-the-Target)  
 3. **Taking Advantage of Asynchronous Logging in the Target**  
   3.1 [Handling Multiple Log Events at Once]  
 4. **Custom Loggers**  
