@@ -39,18 +39,17 @@ It is very common for organizations to have unique and specific needs for loggin
   2.3 [Adding Meta Data](https://github.com/ivanpointer/NuLog/wiki/2.3-Adding-Meta-Data)  
   2.4 [Shutting Down the Target](https://github.com/ivanpointer/NuLog/wiki/2.4-Shutting-Down-the-Target)  
   2.5 [Asynchronous Logging in the Target](https://github.com/ivanpointer/NuLog/wiki/2.5-Asynchronous-Logging-in-the-Target)  
-4. **Custom Loggers**  
-  4.1 [Extending the Default Logger](https://github.com/ivanpointer/NuLog/wiki/4.1-Extending-the-Default-Logger)  
-  4.2 [Implementing a Custom Logger]  
-5. **Meta Data Providers**  
-  5.1 [Purpose of Meta Data Providers]  
-  5.2 [Runtime Meta Data Providers]  
-  5.3 [Static Meta Data Providers]  
-6. **Configuration Extenders**  
-  6.1 [Implementing a Configuration Extender](https://github.com/ivanpointer/NuLog/wiki/6.1-Implementing-a-Configuration-Extender)  
-7. **Creating a Custom Layout**  
-  7.1 [Creating a Custom Layout]  
-8. **Creating a Custom Configuration Builder**  
-  8.2 [Creating a Custom Configuration Builder]  
-9. **Wrapping NuLog**  
-  9.1 [Wrapping NuLog]  
+3. **Custom Loggers**  
+  3.1 [Extending the Default Logger](https://github.com/ivanpointer/NuLog/wiki/4.1-Extending-the-Default-Logger)  
+4. **Meta Data Providers**  
+  4.1 [Purpose of Meta Data Providers]  
+  4.2 [Runtime Meta Data Providers]  
+  4.3 [Static Meta Data Providers]  
+5. **Configuration Extenders**  
+  5.1 [Implementing a Configuration Extender](https://github.com/ivanpointer/NuLog/wiki/6.1-Implementing-a-Configuration-Extender)  
+6. **Creating a Custom Layout**  
+  6.1 [Creating a Custom Layout]  
+7. **Creating a Custom Configuration Builder**  
+  7.1 [Creating a Custom Configuration Builder]  
+8. **Wrapping NuLog**  
+  8.1 [Wrapping NuLog]  
