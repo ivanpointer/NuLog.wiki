@@ -39,8 +39,8 @@ It is very common for organizations to have unique and specific needs for loggin
   2.3 [Adding Meta Data](https://github.com/ivanpointer/NuLog/wiki/2.3-Adding-Meta-Data)  
   2.4 [Shutting Down the Target](https://github.com/ivanpointer/NuLog/wiki/2.4-Shutting-Down-the-Target)  
   2.5 [Asynchronous Logging in the Target](https://github.com/ivanpointer/NuLog/wiki/2.5-Asynchronous-Logging-in-the-Target)  
-3. **Custom Loggers**  
-  3.1 [Extending the Default Logger](https://github.com/ivanpointer/NuLog/wiki/4.1-Extending-the-Default-Logger)  
+3. **Extending the Logger**  
+  3.1 [Extending the Logger](https://github.com/ivanpointer/NuLog/wiki/3.1-Extending-the-Logger)  
 4. **Meta Data Providers**  
   4.1 [Purpose of Meta Data Providers]  
   4.2 [Runtime Meta Data Providers]  
