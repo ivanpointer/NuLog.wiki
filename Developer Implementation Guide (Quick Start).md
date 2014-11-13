@@ -48,7 +48,7 @@ It is very common for organizations to have unique and specific needs for loggin
 5. **Configuration Extenders**  
   5.1 [Implementing a Configuration Extender](https://github.com/ivanpointer/NuLog/wiki/5.1-Implementing-a-Configuration-Extender)  
 6. **Creating a Custom Layout**  
-  6.1 [Creating a Custom Layout]  
+  6.1 [Creating a Custom Layout](https://github.com/ivanpointer/NuLog/wiki/6.1-Creating-a-Custom-Layout)  
 7. **Creating a Custom Configuration Builder**  
   7.1 [Creating a Custom Configuration Builder]  
 8. **Wrapping NuLog**  
