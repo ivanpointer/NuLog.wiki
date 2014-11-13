@@ -24,7 +24,9 @@ This guide exists to instruct developers who wish to implement NuLog in their ap
   3.4 [Text File Target](https://github.com/ivanpointer/NuLog/wiki/3.4-Text-File-Target)  
   3.5 [Email Target](https://github.com/ivanpointer/NuLog/wiki/3.5-Email-Target)  
 4. **Appendix A: Legacy Logging Extension**  
-  4.1 [Using the Legacy Logging Extension](https://github.com/ivanpointer/NuLog/wiki/4.1-Using-the-Legacy-Logging-Extension)
+  4.1 [Using the Legacy Logging Extension](https://github.com/ivanpointer/NuLog/wiki/4.1-Using-the-Legacy-Logging-Extension)  
+5. **Appendix B: MVC Logging Extension**  
+  5.1 [Using the MVC Logging Extension]  
 
 ## Customizing NuLog
 It is very common for organizations to have unique and specific needs for logging.  NuLog was built from the ground-up with this in mind.  Step-by-step, I walk you through the different ways to extend, wrap and enhance NuLog without having to modify the source:
@@ -50,6 +52,6 @@ It is very common for organizations to have unique and specific needs for loggin
 6. **Creating a Custom Layout**  
   6.1 [Creating a Custom Layout](https://github.com/ivanpointer/NuLog/wiki/6.1-Creating-a-Custom-Layout)  
 7. **Creating a Custom Configuration Builder**  
-  7.1 [Creating a Custom Configuration Builder]  
+  7.1 [Creating a Custom Configuration Builder](https://github.com/ivanpointer/NuLog/wiki/7.1-Creating-a-Custom-Configuration-Builder)  
 8. **Wrapping NuLog**  
-  8.1 [Wrapping NuLog]  
+  8.1 [Wrapping NuLog](https://github.com/ivanpointer/NuLog/wiki/8.1-Wrapping-NuLog)  
