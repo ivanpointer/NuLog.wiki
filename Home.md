@@ -36,8 +36,6 @@ This guide exists to instruct developers who wish to implement NuLog in their ap
   3.5 [Email Target](https://github.com/ivanpointer/NuLog/wiki/3.5-Email-Target)  
 4. **Appendix A: Legacy Logging Extension**  
   4.1 [Using the Legacy Logging Extension](https://github.com/ivanpointer/NuLog/wiki/4.1-Using-the-Legacy-Logging-Extension)  
-5. **Appendix B: MVC Logging Extension**  
-  5.1 [Using the MVC Logging Extension](https://github.com/ivanpointer/NuLog/wiki/5.1-Using-the-MVC-Logging-Extension)  
 
 ## Extending NuLog
 **Read First:** [Introduction to Extending NuLog](https://github.com/ivanpointer/NuLog/wiki/Introduction-to-Extending-NuLog)
