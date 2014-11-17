@@ -1,4 +1,4 @@
-_Looking for a "quick start" guide? See: [Developer Implementation Guide (Quick-Start)](https://github.com/ivanpointer/NuLog/wiki/Developer-Implementation-Guide-(Quick-Start))_
+_Looking for a "quick start" guide? See: [Developer Implementation Guide (Quick-Start)](https://github.com/ivanpointer/NuLog/wiki#developer-implementation-quick-start-guide)_
 
 ## Introduction to NuLog
 This section is for persons who are new to the concept of logging in software development (Students and Junior Developers etc.)  If this is not you, and you are already familiar with the concepts of logging in software, move onto the next sections.  A link to the introduction is provided here:
