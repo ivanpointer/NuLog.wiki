@@ -55,3 +55,6 @@ It is very common for organizations to have unique and specific needs for loggin
   6.1 [Creating a Custom Layout](https://github.com/ivanpointer/NuLog/wiki/6.1-Creating-a-Custom-Layout)  
 7. **Creating a Custom Configuration Builder**  
   7.1 [Creating a Custom Configuration Builder](https://github.com/ivanpointer/NuLog/wiki/7.1-Creating-a-Custom-Configuration-Builder)  
+
+## Advanced Extensions
+Coming soon.  Examples like creating a custom harness for automatically updating the logging configuration using a web service, enabling teams to manage logging for their applications with a central web application.
