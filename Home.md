@@ -42,9 +42,9 @@ This guide exists to instruct developers who wish to implement NuLog in their ap
   5.1 [Using the MVC Logging Extension](https://github.com/ivanpointer/NuLog/wiki/5.1-Using-the-MVC-Logging-Extension)  
 
 ## Extending NuLog
-It is very common for organizations to have unique and specific needs for logging.  NuLog was built from the ground-up with this in mind.  Step-by-step, I walk you through the different ways to extend, wrap and enhance NuLog without having to fork the core:
-
 **Read First:** [Introduction to Extending NuLog](https://github.com/ivanpointer/NuLog/wiki/Introduction-to-Extending-NuLog)
+
+It is very common for organizations to have unique and specific needs for logging.  NuLog was built from the ground-up with this in mind.  Step-by-step, I walk you through the different ways to extend, wrap and enhance NuLog without having to fork the core:
 
 1. **Building a Simple Target**  
   1.1 [Basic Anatomy of a Target](https://github.com/ivanpointer/NuLog/wiki/1.1-Basic-Anatomy-of-a-Target)  
