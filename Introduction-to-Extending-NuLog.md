@@ -1,0 +1,15 @@
+## Introduction
+**First-things-first:** this section "Extending NuLog" assumes a understanding of the standard implementation of NuLog.  If you are not yet familiar with how NuLog is implemented, I suggest you go through the first portion of the developer implementation guide, [Standard Implementation](https://github.com/ivanpointer/NuLog/wiki/Developer-Implementation-Guide-(Quick-Start)#standard-implementation).
+
+NuLog has been designed to handle the majority of logging needs, and to be easily extensible for the cases that aren't handled out of the box.  This section of the developer implementation guide, "Extending NuLog", is not presented in any particular order, but is instead designed to provide information on extending the significant portions of the framework designed for extension.
+
+This introduction serves to introduce you to the concepts of extending NuLog in a cursory fashion, empowering you to quickly and selectively extend NuLog to your specific needs.
+
+## Use a Class Library
+It is basic best practice to keep your extensions to NuLog agnostic to a specific project and encapsulated into a class library.  In fact, [MEF](http://msdn.microsoft.com/en-us/library/dd460648(v=vs.110).aspx) can be used to automatically wire extensions for NuLog.  For the classes that implement MEF at least, they have to be implemented in a class library in order for NuLog to have the scope necessary to find them.
+
+## Create Custom Targets and Target Configurations First
+The targets are really where the "rubber meets the road".  They are the bottom line and are the part that you need to get working first.  Custom targets can log events over a web service, into a database or some other destination.  These will likely be the most common extension done for NuLog, alongside meta data providers. Sections "1. Building a Simple Target" and "2. Building an "Advanced" Target: Adding a Splash of Color" cover creating custom targets and their configs.  The rest of the extensions are a bit more "loosely" ordered.  You can get started with [1.1 Basic Anatomy of a Target](https://github.com/ivanpointer/NuLog/wiki/1.1-Basic-Anatomy-of-a-Target).
+
+## Creating Custom Meta Data Providers
+Meta data providers are used to automate adding meta data to log events sent through the framework.  These are most generally helpful for automatically gathering information like a URL, IP addresses or machine-state information.  Meta data providers are setup as either static or runtime.  Runtime meta data providers are most generally used to gather process state information (such as a request URL), whereas static meta data providers are used to collect more global and static information, such as machine name.  Next to custom targets, custom meta data providers will be one of the most common extensions to NuLog.  See the section "4. Meta Data Providers" for more information on creating custom meta data providers.  Start with [4.1 Introduction to Meta Data Providers](https://github.com/ivanpointer/NuLog/wiki/4.1-Introduction-to-Meta-Data-Providers).
