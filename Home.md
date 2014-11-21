@@ -58,6 +58,8 @@ It is very common for organizations to have unique and specific needs for loggin
   6.1 [Creating a Custom Layout](https://github.com/ivanpointer/NuLog/wiki/6.1-Creating-a-Custom-Layout)  
 7. **Creating a Custom Configuration Builder**  
   7.1 [Creating a Custom Configuration Builder](https://github.com/ivanpointer/NuLog/wiki/7.1-Creating-a-Custom-Configuration-Builder)  
+8. **Creating Custom Extenders**  
+  8.1 [Creating the Trace Listener Extender](https://github.com/ivanpointer/NuLog/wiki/8.1-Creating-the-Trace-Listener-Extender)  
 
 ## Advanced Extensions
 This is "on hold" for now so that I can focus on getting RC1 out.  This will be planned for RC2.  This section will include examples like creating a custom harness for automatically updating the logging configuration using a web service, enabling teams to manage logging for their applications with a central web application.
