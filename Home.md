@@ -60,3 +60,6 @@ It is very common for organizations to have unique and specific needs for loggin
   7.1 [Creating a Custom Configuration Builder](https://github.com/ivanpointer/NuLog/wiki/7.1-Creating-a-Custom-Configuration-Builder)  
 8. **Creating Custom Extenders**  
   8.1 [Creating the Trace Listener Extender](https://github.com/ivanpointer/NuLog/wiki/8.1-Creating-the-Trace-Listener-Extender)  
+
+## Other Documentation
+1. [Architectural Decisions](https://github.com/ivanpointer/NuLog/wiki/Architectural-Decisions)
