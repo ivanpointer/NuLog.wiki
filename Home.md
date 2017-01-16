@@ -1,3 +1,6 @@
+## IMPORTANT NOTE
+NuLog is in the middle of a rewrite, a "[Take2](https://github.com/ivanpointer/NuLog/tree/master/Take2)" of sorts.  This documentation will be sorely out of date once complete.
+
 ## Introduction to NuLog
 This section is for persons who are new to the concept of logging in software development (Students and Junior Developers etc.)  If this is not you, and you are already familiar with the concepts of logging in software, move onto the next sections.  A link to the introduction is provided here:
 
@@ -6,6 +9,10 @@ This section is for persons who are new to the concept of logging in software de
 3. [NuLog Basic Architecture](https://github.com/ivanpointer/NuLog/wiki/3.-NuLog-Basic-Architecture)
 
 ## Developer Implementation (Quick-Start) Guide
+### There is no better documentation than the source itself.
+The re-imagining of NuLog is being written using TDD, and I have a convention that all tests method names should start with `Should_` and should document one expected behavior of the system under test.  I believe that unit tests' first objective is to document the expected behavior of a system, with a secondary benefit of verifying that the system conforms.  As such - [reading through the test methods](https://github.com/ivanpointer/NuLog/tree/master/Take2/NuLog.Tests) will be the most up-to-date and accurate documentation of the expected behavior.
+
+### Quick-Start Guide
 This guide exists to instruct developers who wish to implement NuLog in their application in doing so.  Samples for these sections are included in the source code, in the "NuLog.Samples" project.  Let's dig in:
 
 1. **The Basics**  
